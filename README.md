@@ -1,7 +1,7 @@
 # Contingency of Gödel Incompleteness on a Base External to the Recursive Generative Process
 
 # Note
-
+Gödel's incompleteness theorems apply to formal axiomatic systems (specifically consistent systems strong enough to do basic arithmetic, where proof-checking/generation is algorithmic/mechanical if a system meets all but isnt pure mechincal then it wouldnt meeet sucha  requirement)
 This argument concerns the hypothetical in which physical reality is Gödel-incomplete and therefore has an external ground for the state-by-state transitions we experience.
 
 In short, physical reality operates under the recursive step function h, while g is external to h and supplies the base-case value from which those steps begin. The parameter y is the same value in all three places: it is an argument of f, of the base function g, and of the step function h. It is fixed prior to the recursion and is carried unchanged through every step; neither g nor the successive applications of h generate it.
